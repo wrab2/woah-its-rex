@@ -318,6 +318,8 @@ let oreList = {
     '🛑': {  'numRarity': 1000000000, 'hasLog': true,  'caveExclusive': false, 'spawnMessage': 'Curious.. very curious.. you found what you came for, now leave...', 'oreTier': 'Interstellar',  },
     '⭕': {  'numRarity': 600000000, 'hasLog': true,  'caveExclusive': false, 'spawnMessage': "You're still here? Very well. Do not say you were never warned...", 'oreTier': 'Flawless',  },
     '🔕': {  'numRarity': 225000000, 'hasLog': true,  'caveExclusive': false, 'spawnMessage': "You shouldn't be here. Turn back while you still can...", 'oreTier': 'Flawless',  },
+    '🧜‍♀️': {  'numRarity': 345000000, 'hasLog': true,  'caveExclusive': true, 'spawnMessage': 'jane says this one is way better in btd6', 'oreTier': 'Flawless', "oreName" : "Mermaid" },
+    '🐚': {  'numRarity': 6500000, 'hasLog': true,  'caveExclusive': true, 'spawnMessage': 'you can hear jane yelling at john in it', 'oreTier': 'Mystical', "oreName" : "Spiral Shell" },
     'curry': {  'numRarity': 6666666, 'hasLog': true,  'caveExclusive': true, 'spawnMessage': 'not as good as lebron james', 'oreTier': 'Hyperdimensional', 'hasImage' : true, "src" : "media/ores/curry.png", "oreName" : "Curry" },
     '✡️': {  'numRarity': 6666666, 'hasLog': true,  'caveExclusive': true, 'spawnMessage': 'In a magical zone where all things intertwine, the star of creation itself shines bright...', 'oreTier': 'Celestial',  },
     '🇮🇴': {  'numRarity': 1, 'hasLog': false,  'caveExclusive': true, 'spawnMessage': '', 'oreTier': 'Layer', },
